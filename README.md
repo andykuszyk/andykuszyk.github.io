@@ -15,6 +15,18 @@ I currently work with Golang, Terraform, AWS, and Kubernetes at [Typeform](https
 🎤 If you're interested in my conference appearances, you can find them [here](./conferences/README.md)
 
 ---
+## [How I'm using AI as a Software Engineer in November 2026](./2026-11-28-how-i-use-ai-in-november-2026.md)
+More than a year ago, I published [a blog post](https://akuszyk.com/2025-07-18-how-i-use-ai-in-july-2025.html) about how I used AI as a Software Engineer. At the time, I thought I would be writing a follow-up post in a few months—or even weeks—based on the rapid rate of change in the industry.
+
+Well, it's taken me more than a year to write the sequel, not that there's been any decrease in the pace of change.
+
+Over the last year, my usage of AI has settled into the bedrock of my daily work as a Software Engineer. As I'm sure is true for many people in the industry, it has gone from being a novelty to a tried-and-tested tool in my toolkit. I don't use it for everything, but where I do use it there is no doubt about its amplification of my productivity.
+
+In this post I'll outline the main tools and use cases for AI in my work.
+
+*Published: 28th November 2026*
+
+---
 ## [The Art of Reading Files in the AI Age (2/9)](./2026-08-13-reading-a-file.md)
 
 Reading a file is probably the most fundamental skill when it comes to editing text files. Before you can insert, search, edit, or otherwise manipulate a file, you need to be able to read it.
