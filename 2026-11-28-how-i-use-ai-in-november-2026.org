@@ -8,6 +8,27 @@
 !theme crt-green
 skinparam backgroundColor transparent
 #+end_src
+* LinkedIn post                                                    :noexport:
+#+begin_src markdown
+More than a year ago, I published a blog post (https://akuszyk.com/2025-07-18-how-i-use-ai-in-july-2025.html) about how I used AI as a Software Engineer. At the time, I thought I would be writing a follow-up post in a few months—or even weeks—based on the rapid rate of change in the industry 😅
+
+Well, it's taken me more than a year to write the sequel, not that there's been any decrease in the pace of change! 📈
+
+In 𝗝𝘂𝗹𝘆 𝟮𝟬𝟮𝟱, I was using AI for two main things:
+
+1. Technical question and answer
+2. Interactive code editing
+
+In other words, I was using it as a 𝑟𝑒𝑝𝑙𝑎𝑐𝑒𝑚𝑒𝑛𝑡 𝑓𝑜𝑟 𝑠𝑒𝑎𝑟𝑐ℎ𝑖𝑛𝑔 𝑡ℎ𝑒 𝑤𝑒𝑏, and for 𝑐𝑜𝑑𝑒 𝑔𝑒𝑛𝑒𝑟𝑎𝑡𝑖𝑜𝑛—both at the micro and macro levels.
+
+In 𝗡𝗼𝘃𝗲𝗺𝗯𝗲𝗿 𝟮𝟬𝟮𝟲, this usage has changed somewhat. Now, I would say my usage falls into three categories:
+
+1. 𝗗𝗲𝗲𝗽 𝗿𝗲𝘀𝗲𝗮𝗿𝗰𝗵 founded in primary sources
+2. 𝗟𝗮𝗿𝗴𝗲-𝘀𝗰𝗮𝗹𝗲 𝗰𝗼𝗱𝗲 𝗴𝗲𝗻𝗲𝗿𝗮𝘁𝗶𝗼𝗻 and task delegation
+3. 𝗡𝗼-𝗰𝗼𝗱𝗲 𝗶𝗻𝘁𝗲𝗴𝗿𝗮𝘁𝗶𝗼𝗻 between disparate systems
+
+If you're interested in more details about these use cases and how I am—of course!—using Emacs for all of this, you can find the latest post here: https://akuszyk.com/2026-11-28-how-i-use-ai-in-november-2026.html 🤓
+#+end_src
 * How I'm using AI as a Software Engineer in November 2026
 More than a year ago, I published [[https://akuszyk.com/2025-07-18-how-i-use-ai-in-july-2025.html][a blog post]] about how I used AI as a Software Engineer. At the time, I thought I would be writing a follow-up post in a few months—or even weeks—based on the rapid rate of change in the industry.
 
