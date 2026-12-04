@@ -10,7 +10,7 @@ skinparam backgroundColor transparent
 #+end_src
 * LinkedIn post                                                    :noexport:
 #+begin_src markdown
-More than a year ago, I published a blog post (https://akuszyk.com/2025-07-18-how-i-use-ai-in-july-2025.html) about how I used AI as a Software Engineer. At the time, I thought I would be writing a follow-up post in a few months—or even weeks—based on the rapid rate of change in the industry 😅
+More than a year ago, I published a blog post (https://akuszyk.com/2025-07-18-how-i-use-ai-in-july-2025.html ) about how I used AI as a Software Engineer. At the time, I thought I would be writing a follow-up post in a few months—or even weeks—based on the rapid rate of change in the industry 😅
 
 Well, it's taken me more than a year to write the sequel, not that there's been any decrease in the pace of change! 📈
 
