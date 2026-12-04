@@ -8,6 +8,20 @@
 !theme crt-green
 skinparam backgroundColor transparent
 #+end_src
+* LinkedIn post                                                    :noexport:
+#+begin_src markdown
+In the age of AI, agents read files, write files, and navigate files. Humans never need to edit text files again, right?! 🤖
+
+Personally, I'm not so sure! 😅
+
+I maintain that there's an 𝑎𝑟𝑡 to editing text files, and that knowledge of this arcane art makes us better software engineers—whether we're using agents or not 🧙
+
+That's why I'm writing a blog post series about the 𝗔𝗿𝘁 𝗼𝗳 𝗧𝗲𝘅𝘁 𝗘𝗱𝗶𝘁𝗶𝗻𝗴 𝗶𝗻 𝘁𝗵𝗲 𝗔𝗜 𝗔𝗴𝗲, and I'm happy to share I've just published the 3rd installment: 𝑛𝑎𝑣𝑖𝑔𝑎𝑡𝑖𝑛𝑔 𝑓𝑖𝑙𝑒𝑠.
+
+If you're interested in the fundamentals of navigating text files in Vim, Emacs, or the Linux command-line, you can check out the full post here: https://akuszyk.com/2026-12-04-the-art-of-navigating-files.html 🤓
+
+I'll leave the link to the full series in the comments 💬
+#+end_src
 * The Art of Navigating Files in the AI Age
 Once you know how to [[./2026-08-13-reading-a-file.md][read a file]] from anywhere (e.g. Vim, Emacs, or the Linux command-line), the next thing you need to know is how to /navigate/ that file.
 
