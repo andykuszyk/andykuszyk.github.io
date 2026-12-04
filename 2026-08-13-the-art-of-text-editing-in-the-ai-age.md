@@ -22,8 +22,8 @@ I'm going to structure the series around individual text editing operations, and
 The topics I'm going to cover are:
 
 1.  The art of text editing *(this post!)*
-2.  Reading a file
-3.  Navigating a file
+2.  [Reading a file](./2026-08-13-reading-a-file.md)
+3.  [Navigating a file](./2026-12-04-the-art-of-navigating-files.md)
 4.  Searching within a file
 5.  Finding a file in a project
 6.  Searching within files in a project

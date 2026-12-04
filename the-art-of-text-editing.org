@@ -31,7 +31,7 @@ That's why I've decided to write this blog post series about the /art/ of editin
 
 1. [[./2026-08-13-the-art-of-text-editing-in-the-ai-age.md][The art of text editing]]
 2. [[file:2026-08-13-reading-a-file.md][Reading a file]]
-3. Navigating a file
+3. [[./2026-12-04-the-art-of-navigating-files.md][Navigating a file]]
 4. Searching within a file
 5. Finding a file in a project
 6. Searching within files in a project

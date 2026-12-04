@@ -15,6 +15,20 @@ I currently work with Golang, Terraform, AWS, and Kubernetes at [Typeform](https
 🎤 If you're interested in my conference appearances, you can find them [here](./conferences/README.md)
 
 ---
+## [The Art of Navigating Files in the AI Age (3/9)](./2026-12-04-the-art-of-navigating-files.md)
+Once you know how to [read a file](./2026-08-13-reading-a-file.md) from anywhere (e.g. Vim, Emacs, or the Linux command-line), the next thing you need to know is how to *navigate* that file.
+
+In the age of AI, this is such a basic skill that it's barely even worth thinking about. After all, agents read and write the files, so why would you need to know how to navigate one?!
+
+Well, as I've described in my [previous posts](./the-art-of-text-editing.md), I think a solid understanding of the fundamentals of text editing are as important now as they always have been. Perhaps more so since we're physically editing files less often.
+
+So, if you can open a file using foundational and ubiquitous tools, how do you navigate those files? As per my previous posts, I'll walk through the basics of navigating files in vanilla Vim and Emacs, as well as the Linux command-line.
+
+> ℹ️ This blog post is part of a [series](the-art-of-text-editing.md) about the art of text editing in the AI age.
+
+*Published: 4th December 2026*
+
+---
 ## [How I'm using AI as a Software Engineer in November 2026](./2026-11-28-how-i-use-ai-in-november-2026.md)
 More than a year ago, I published [a blog post](https://akuszyk.com/2025-07-18-how-i-use-ai-in-july-2025.html) about how I used AI as a Software Engineer. At the time, I thought I would be writing a follow-up post in a few months—or even weeks—based on the rapid rate of change in the industry.
 
