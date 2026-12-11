@@ -5,6 +5,12 @@
 * Conference appearances
 I enjoy sharing my ideas and experiences, and have recently started speaking at conferences. If you'd like to get in touch about speaking opportunities, please reach out on [[https://www.linkedin.com/in/andy-kuszyk][LinkedIn]].
 -----
+* How ISVs ship agent products faster: Twilio and Typeform on AgentCore
+** AWS re:Invent Las Vegas, 30th November 2026
+At re:Invent 2026, I shared Typeform's experiences of building a multi-agent AI architecture using AWS AgentCore. I shared the stage with colleagues from AWS and Twilio, and demonstrated how our product works in a live demo.
+
+When the recording of this talk is available, I will post it here.
+-----
 * Building a polyglot multi-agent AI architecture on AWS AgentCore
 ** GopherCon UK, 13th June 2026
 :PROPERTIES:

@@ -5,6 +5,18 @@ I enjoy sharing my ideas and experiences, and have recently started speaking at 
 ---
 
 
+# How ISVs ship agent products faster: Twilio and Typeform on AgentCore
+
+
+## AWS re:Invent Las Vegas, 30th November 2026
+
+At re:Invent 2026, I shared Typeform's experiences of building a multi-agent AI architecture using AWS AgentCore. I shared the stage with colleagues from AWS and Twilio, and demonstrated how our product works in a live demo.
+
+When the recording of this talk is available, I will post it here.
+
+---
+
+
 # Building a polyglot multi-agent AI architecture on AWS AgentCore
 
 
